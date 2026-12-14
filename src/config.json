@@ -2,14 +2,16 @@
   "models-path":"",
 
   "embed": {
-    "model": "all-mpnet-base-v2"
+    "model": "all-mpnet-base-v2",
+    "gpu": false
   },
 
   "llm": {
     "model": "Llama-3.2-8B-Instruct-Q3_K_M.gguf",
     "max-tokens": 4096,
     "n-ctx": 4096,
-    "temperature": 0.3
+    "temperature": 0.3,
+    "gpu": true
   },
 
   "rag": {
